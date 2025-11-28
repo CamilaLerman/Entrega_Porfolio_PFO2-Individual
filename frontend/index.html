@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Camila Lerman | Portafolio |Desarrolladora de software</title>
+    <meta name="description" content="Desarrolladora de software. Diseño UX/UI, y análisis de datos. Mira estos proyectos y contáctame.">
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Iconos Lenguajes y herramientas-->
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">
+                <img class="logo" src="img/logo-nav.svg" alt="Logo Camila Lerman" />
+            </a>
+            <!-- BOTÓN HAMBURGUESA PARA MOBILE-->
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <i class="bars fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- HERO/HOME/INICIO-->
+        <section id="home" class="hero">
+            <img class="hero-bg" src="img\fondo-home.jpg" alt="Fondo Home" />
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-h2">Desarrolladora de Software</h2>
+                    <h1 class="hero-title">
+                        <span class="hero-name">Camila Lerman</span>
+                        <span class="hero-subtitle" aria-hidden="true">Portafolio</span>
+                    </h1>
+                </div>
+                    <a class="hero-cta" href="#proyectos" aria-label="Ir a proyectos">Ver mis proyectos
+                        <i class="code fa-solid fa-code"></i>
+                    </a>
+            </div>
+        </section>
+        <!-- SOBRE MÍ -->
+        <section id="sobre-mi" class="sobre-mi-section">
+            <div class="sobre-mi-header">
+                <h2>Sobre mí</h2>
+                <h3 class="saludo-texto">¡Hola!</h3>
+                <p class="sobre-mi-texto"> Soy Camila, desarrolladora de software con un enfoque creativo. 
+                    Disfruto resolver problemas de manera simple y 
+                    encontrar soluciones que no solo funcionen, 
+                    sino que también sean agradables de construir. 
+                    Para mí, el código es un espacio donde puedo explorar, 
+                    aprender y divertirme mientras doy forma a ideas reales. </p>
+            </div>
+            <div class="sobre-mi-media" aria-label="Camila saludando">
+                <video class="sobre-mi-video" autoplay muted playsinline loop preload="metadata"
+                    poster="img/foto__CV.jpeg" width="640" height="640">
+                    <source src="img/sobre-mi.mp4" type="video/mp4">
+                    <img src="img/foto__CV.jpeg" alt="Foto de Camila" />
+                </video>
+            </div>
+            <a href="cv/cv.html" class="cv-btn"><i class="document fa-solid fa-file"></i>Explorá mi CV</a>
+        </section>
+        <!-- CONOCIMIENTOS -->
+        <section class="sobre-mi-conocimientos">
+            <h3>Algunas de las herramientas que conozco y utilizo</h3>
+            <div class="conocimientos-carrusel">
+                <!--<button class="tech-btn left" aria-label="Anterior"><i class="fa-solid fa-angle-left"></i></button> -->
+                <div class="conocimientos-logos">
+                    <ul class="conocimientos-scroll">
+                        <!--Lista base-->
+                        <li><i class="devicon-python-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-css3-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-html5-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-javascript-plain colored"></i></li>
+                        <li><i class="devicon-java-plain-wordmark"></i></li>
+                        <li><i class="devicon-csharp-line-wordmark colored"></i></li>
+                        <li><i class="devicon-mongodb-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-mysql-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-figma-plain colored"></i></li>
+                        <li><i class="devicon-googlecolab-plain colored"></i></li>
+                        <li><i class="devicon-visualstudio-plain colored"></i></li>
+                        <li><i class="devicon-vscode-plain-wordmark colored"></i></li>
+
+                        <!-- Lista clonada para efecto LOOP -->
+                        <li><i class="devicon-python-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-css3-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-html5-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-javascript-plain colored"></i></li>
+                        <li><i class="devicon-java-plain-wordmark"></i></li>
+                        <li><i class="devicon-csharp-line-wordmark colored"></i></li>
+                        <li><i class="devicon-mongodb-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-mysql-plain-wordmark colored"></i></li>
+                        <li><i class="devicon-figma-plain colored"></i></li>
+                        <li><i class="devicon-googlecolab-plain colored"></i></li>
+                        <li><i class="devicon-visualstudio-plain colored"></i></li>
+                        <li><i class="devicon-vscode-plain-wordmark colored"></i></li>
+                        
+                    </ul>
+                </div>
+                <!-- <button class="tech-btn right" aria-label="Siguiente"><i class="fa-solid fa-angle-right"></i></button> -->
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="proyectos-section">
+            <div class="proyectos-header">
+                <h2>Proyectos</h2>
+                <p class="subitutlo">Mis exploraciones más recientes en diseño y desarrollo</p>
+            </div>
+
+            <!--Botón "Ver más proyectos"-->
+            <a class="ver-mas-proj" href="#proyectos" aria-label="Ver más proyectos">Ver más proyectos 
+                        <i class="chevron-right fa-solid fa-chevron-right"></i>
+            </a>
+
+            <div class="banda-construccion">
+                <div class="construccion-track">
+                    <span>SECCIÓN EN CONSTRUCCIÓN —SECCIÓN EN CONSTRUCCIÓN —SECCIÓN EN CONSTRUCCIÓN —SECCIÓN EN CONSTRUCCIÓN —</span>
+                    <!--Se repite para generar el efecto LOOP-->
+                    <span>SECCIÓN EN CONSTRUCCIÓN —SECCIÓN EN CONSTRUCCIÓN —SECCIÓN EN CONSTRUCCIÓN —SECCIÓN EN CONSTRUCCIÓN —</span>
+                </div>
+            </div>
+            
+
+            <div class="proj-grid">
+                <!-- Tarjeta 1-->
+                <article class="proj-card">
+                    <figure class="proj-thumb">
+                        <img src="img/proj_generico.png" alt="Proyecto 1" />
+                    </figure>
+                    <div class="proj-info">
+                        <h3>Proyecto 1</h3>
+                        <p>Texto de ejemplo para mostrar cómo se verá la descripción final del proyecto cuando se cargue la información real</p>
+                        <ul class="proj-lenguajes">
+                            <li>Tecnología 1</li>
+                            <li>Tecnología 2</li>
+                            <li>Tecnología 3</li>
+                        </ul>
+                        <div class="proj-cta">
+                            <!--<a class="btn-ver-demo" href="#" target="_blank" rel="noopener">Ver proyecto</a>-->
+                            <a class="btn-ver-demo" href="#proyectos" >Ver proyecto</a>
+                            <!--<a class="btn-ver-repo" href="#p"target="_blank" rel="noopener">Repositorio</a>-->
+                            <a class="btn-ver-repo" href="#proyectos">Repositorio</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2-->
+                <article class="proj-card">
+                    <figure class="proj-thumb">
+                        <img src="img/proj_generico.png" alt="Proyecto 1" />
+                    </figure>
+                    <div class="proj-info">
+                        <h3>Proyecto 2</h3>
+                        <p>Texto de ejemplo para mostrar cómo se verá la descripción final del proyecto cuando se cargue la información real</p>
+                        <ul class="proj-lenguajes">
+                            <li>Tecnología 1</li>
+                            <li>Tecnología 2</li>
+                            <li>Tecnología 3</li>
+                        </ul>
+                        <div class="proj-cta">
+                            <!--<a class="btn-ver-demo" href="#" target="_blank" rel="noopener">Ver proyecto</a>-->
+                            <a class="btn-ver-demo" href="#proyectos" >Ver proyecto</a>
+                            <!--<a class="btn-ver-repo" href="#"target="_blank" rel="noopener">Repositorio</a>-->
+                            <a class="btn-ver-repo" href="#proyectos">Repositorio</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3-->
+                <article class="proj-card">
+                    <figure class="proj-thumb">
+                        <img src="img/proj_generico.png" alt="Proyecto 1" />
+                    </figure>
+                    <div class="proj-info">
+                        <h3>Proyecto 3</h3>
+                        <p>Texto de ejemplo para mostrar cómo se verá la descripción final del proyecto cuando se cargue la información real</p>
+                        <ul class="proj-lenguajes">
+                            <li>Tecnología 1</li>
+                            <li>Tecnología 2</li>
+                            <li>Tecnología 3</li>
+                        </ul>
+                        <div class="proj-cta">
+                            <!--<a class="btn-ver-demo" href="#proyectos" target="_blank" rel="noopener">Ver proyecto</a>-->
+                            <a class="btn-ver-demo" href="#proyectos" >Ver proyecto</a>
+                            <!--<a class="btn-ver-repo" href="#proyectos"target="_blank" rel="noopener">Repositorio</a>-->
+                            <a class="btn-ver-repo" href="#proyectos">Repositorio</a>
+                        </div>
+                    </div>
+                </article>
+                
+            </div>
+        </section>
+        <!-- SERVICIOS -->
+        <section id="servicios" class="servicios-section">
+            <!-- Encabezado-->
+            <div class="servicios-header">
+                <h2>Servicios</h2>
+                <p class="servicios-intro">
+                    Aporto valor en cada etapa del desarrollo digital: desde el descubrimiento y diseño, hasta el desarrollo y el análisis de datos.
+                </p>
+            </div>
+
+            <!-- Contenido-->
+            <div class="srv-scroller">   
+                <div class="srv-cards" id="srvTrack">
+                    
+                    <!-- Tarjeta 1-->
+                    <article class="srv-card active">
+                        <button class="srv-toggle" aria-expanded="true">
+                            <h3>Descubrimiento y estrategia</h3>
+                            <p class="srv-tag">Definición clara del producto, planificación 
+                                y estructura para comenzar con bases sólidas.</p>
+                        </button>
+                        <div class="srv-body">
+                            <ul class= "srv-list">
+                                <li>Historias de usuario, criterios de aceptación y backlog inicial.</li>
+                                <li>Mapas del sitio, flujos de navegación y jerarquía de contenido.</li>
+                                <li>Definición de objetivos, público, necesidades y alcance.</li>
+                            </ul>
+                            <a class="srv-cta" href="#contacto">Trabajemos en tu idea</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 2-->
+                    <article class="srv-card">
+                        <button class="srv-toggle" aria-expanded="false">
+                            <h3>Diseño de interfaces</h3>
+                            <p class="srv-tag">Experiencias usables, visuales y 
+                                accesibles, desde wireframes hasta prototipos interactivos.</p>
+                        </button>
+                        <div class="srv-body">
+                            <ul class= "srv-list">
+                                <li>Wireframes y prototipos (low/high-fi).</li>
+                                <li>UI Design, Design System, componentes y tokens.</li>
+                                <li>Accesibilidad WCAG.</li>
+                                <li>Tests con usuarios y reporte de mejoras.</li>
+                            </ul>
+                            <a class="srv-cta" href="#contacto">Trabajemos en tu idea</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 3-->
+                    <article class="srv-card">
+                        <button class="srv-toggle" aria-expanded="false">
+                            <h3>Desarrollo</h3>
+                            <p class="srv-tag">Implementación técnica: frontend, backend 
+                                y aplicaciones multiplataforma.</p>
+                        </button>
+                        <div class="srv-body">
+                            <ul class= "srv-list">
+                                <li>Frontend (React, Next.js, HTML/CSS, responsive).</li>
+                                <li>Backend & APIs (Node, Express, CRUD, autenticación).</li>
+                                <li>Apps móviles y de escritorio</li>
+                                <li>Desarrollo y mantenimiento de bases de datos.</li>
+                            </ul>
+                            <a class="srv-cta" href="#contacto">Trabajemos en tu idea</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 4-->
+                    <article class="srv-card">
+                        <button class="srv-toggle" aria-expanded="false">
+                            <h3>Análisis de datos</h3>
+                            <p class="srv-tag">De datos crudos a insights claros mediante limpieza, 
+                                dashboards y visualizaciones.</p>
+                        </button>
+                        <div class="srv-body">
+                            <ul class= "srv-list">
+                                <li>Limpieza, normalización y preparación de datos.</li>
+                                <li>Consultas y modelado básico (SQL, Sheets, Looker, Power BI).</li>
+                                <li>Dashboards interactivos y visualizaciones clave.</li>
+                                <li>Informes finales basados en insights.</li>
+                            </ul>
+                            <a class="srv-cta" href="#contacto">Trabajemos en tu idea</a>
+                        </div>
+                    </article>
+                </div>
+                <!-- Dots de paginación-->
+                <div class="srv-dots" id="srvDots" aria-label="Paginación de servicios"></div>
+            </div>
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id= "contacto" class="contacto-section">
+            <!-- Fondo -->
+            <div class="contacto-bg">
+                <img 
+                    src="img/seccion_contacto@x1.jpg"
+                    srcset=
+                        "img/seccion_contacto@x1.jpg 1x, 
+                        img/seccion_contacto@x2.jpg 2x,
+                        img/seccion_contacto@x3.jpg 3x,
+                        img/seccion_contacto@x4.jpg 4x" 
+
+                    sizes="100vw"
+                    alt="Fondo postal" />
+            </div>
+
+            <div class="contacto-content">
+                <!-- Caja derecha (formulario) -->
+                <form id="contact-form" class="contacto-formulario">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Escriba su nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono (opcional)</label>
+                        <input type="text" id="telefono" name="telefono" placeholder="Teléfono de contacto">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Mensaje" required></textarea>
+                    </div>
+                    <div class="form-buttons">
+                        <button type="submit" class="btn-enviar">Enviar</button>
+                        <button type="reset" class="btn-borrar">Borrar</button>
+                    </div>
+                </form>
+                <!-- Caja izquierda (texto) -->
+                <div class="contacto-texto">
+                    <h2>¡Estemos en contacto!</h2>
+                    <p>¿Querés charlar sobre un proyecto o colaboración? ¡Escribime!</p>
+                </div>
+            </div>
+            <!-- Estado del mensaje -->
+            <p id="status-message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-container" aria-label="Pie de página con redes, contacto y navegación">
+            <div class="footer-logo">
+                <img src="img/logo_crema.png" alt="Logo personal">
+            </div>
+            <!-- Redes y contacto -->
+            <div class="footer-social">
+                <h3>Conectemos</h3>
+                <div class="iconos">
+                    <a href="https://www.linkedin.com/in/camila-lerman/" target="_blank"><i class="fa-brands fa-linkedin"></i>  in/camila-lerman/</a>
+                    <a href="https://github.com/CamilaLerman" target="_blank"><i class="fa-brands fa-github"></i>github.com/CamilaLerman</a>
+                    <a href="mailto:camilalerman939@gmail.com?subject=Contacto%20desde%20la%20web&body=Hola%20Camila,%20vi%20tu%20portafolio%20y%20quisiera%20contactarme%20con%20vos..." target="_blank"><i class="fa-solid fa-envelope"></i> camilalerman939@gmail.com</a>
+                </div>
+            </div>
+            <!-- Navegación -->
+            <div class="footer-nav">
+                <h3>Navegación</h3>
+                <a href="#home">Inicio</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <!-- Creditos -->
+            <div class="footer-text">
+                <p>© 2025 Camila Lerman. Todos los derechos reservados.</p>
+            </div>
+    </footer>
+
+    <!-- CV otra ventana -->
+    <dialog  class="modal-cv" id="modalCV">
+        <div class="modal-cv-content">
+            <span class="close-modal" id="cerrarModalCV">&times;</span>
+            <iframe src="cv/cv.html" class="cv-vista-previa"></iframe>
+
+            <a href="CV_web" download class="btn-descargar">
+                Descargar PDF
+            </a>
+        </div>
+    </dialog>
+
+    <!--Botón flotante: Datos de contacto-->
+    <div class="btn-flotante">
+        <button class="plus-cotacto" id="plus-contacto"> <i class="plus-icon fa-solid fa-plus"></i></button>
+        <div class="btn-links">
+            <button class="fab" data-tooltip="Ir a LinkedIn" onclick="window.open('https://www.linkedin.com/in/camila-lerman/', '_blank')">
+                <i class="fa-brands fa-linkedin" alt="LinkedIn"> </i>
+            </button>
+            <button class="fab" data-tooltip="Ir a GitHub" onclick="window.open('https://github.com/CamilaLerman', '_blank')">
+                <i class="fa-brands fa-github"></i>
+            </button>
+            <button class="fab" data-tooltip="Copiar Email" onclick="copyEmail()">
+                <i class="fa-solid fa-envelope"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="module" src="js/contacto.js"></script>
+    <script type="module" src="js/servicios.js"></script>
+    <script type="module" src="js/sobre-mi.js"></script>
+    <script type="module" src="js/tools.js"></script>
+    <script type="module" src="js/main.js"></script>
+
+
+</body>
+</html>

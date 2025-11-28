@@ -1,0 +1,113 @@
+:root{
+    --bg:#F4F1EA;        /* fondo/papel */
+    --ink:#292A2A;       /* texto base */
+    --muted:#292A2A;     /* secundarios */
+    --accent:#E28C46;    /* acento foto de perfil*/
+    --line:#E6E1D8;      /* líneas suaves */
+    --leaf:#F4F1EA;      /* fondo sidebar*/
+    --head:#1E2C1C;      /* títulos */
+    --h1:"Playfair Display", serif;
+    --h2:"Quicksand", sans-serif;
+    --body:"Nunito", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height: 100%;}
+body{margin:0;color:var(--line);background:var(--bg);font:400 14px/1.55 var(--body)}
+
+.cv{
+    max-width:900px;
+    margin:24px auto;            
+    background:var(--bg);
+    display:grid;
+    grid-template-columns:300px 1fr;
+    border:1px solid var(--line);
+    border-radius:18px;             /* puntas redondeadas */
+    box-shadow:0 8px 32px rgba(0,0,0,.06);
+}
+
+/* SIDEBAR */
+.sidebar{
+    padding: 28px 26px 32px 26px;     
+    background:
+        linear-gradient(#F4F1EAEE, #F4F1EAEE), /* gradiente para legibilidad */
+        url("img/fondo_flores.jpg");
+    background-size: cover;                
+    background-position: center;
+    background-repeat: no-repeat;          
+    border-right: 1px solid var(--line);
+}
+
+/*Foto de perfil*/
+.perfil{display:grid;place-items:center;margin-bottom:18px}
+.perfil img{
+    width: 200px;
+    height: 200px;
+    object-fit:cover;
+    border-radius: 999px;
+    border: 4px solid var(--accent);
+    outline:2px solid #ffd9cf
+}
+
+/*Bloque y bullets de Habilidades*/
+.sidebar .bullets{ list-style: disc; padding-left: 28px; margin-left: 0 }
+.sidebar .bullets li{ margin: 6px 0; line-height: 1.5 }
+.sidebar .bullets li::marker{ color: var(--accent) }
+
+/*Sección CONTACTO*/
+ul.contacto{list-style:none;padding:0;margin:8px 0 20px}
+    .contacto li{display:flex;align-items:center;gap:8px;margin:8px 0;}
+    .contacto i{color:var(--accent);width:18px;text-align:center;font-size:14px}
+    .contacto a{color:var(--ink);text-decoration:none}
+    .contacto span{color:var(--ink);text-decoration:none}
+    .contacto a:hover{color:var(--accent);text-decoration:underline}
+
+/*Detalles para las secciones en general*/
+.bloque{margin-top: 0;}
+.bloque+.bloque{margin-top: 20px;}
+.bloque h3{margin:18px 0 8px;font:700 16px/1.1 var(--h1);color:var(--head);letter-spacing:.06em;text-transform:uppercase}
+.bloque p{margin: 0 0 8px;font:400 14px var(--body);color:var(--ink)}
+.bullets{margin:0;padding: 0 0 18px}
+.bullets li{margin: 0 0 8px;font:400 14px var(--body);color:var(--ink)}
+
+/* CONTENIDO PRINCIPAL */
+
+.contenido{ padding: 28px 36px}
+.header{margin-bottom: 8px}
+    h1{margin: 0;font:700 40px/1.05 var(--h1);color:var(--head);letter-spacing:0.02em;}
+    h2{margin:6px 0 0;font-weight:300;color: var(--ink);letter-spacing:0.2em}
+.contenido .bloque p{margin:0 0 8px;font:400 14px/1.55 var(--body);color:var(--ink)}
+.experiencia p{margin:0 0 8px}
+.experiencia p:first-child{font-weight:700; color:var(--head)}
+.experiencia p:nth-child(2){font-size:15px; color:var(--ink)}
+
+
+/*BOTONES*/
+
+.cv-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background: #f0f4ec;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 100; 
+}
+
+.btn-volver,
+.btn-descargar-pdf {
+    padding: 10px 18px;
+    background: #1f4e35;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+
+.btn-volver:hover,
+.btn-descargar-pdf:hover {
+    background: #143726;
+}
